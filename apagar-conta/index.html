@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apagar a conta · Konekta</title>
+  <meta name="description" content="Como apagar a sua conta da Konekta e os dados associados, com ou sem a aplicação.">
+  <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="dentro"><a class="marca" href="../">Konekta<span>Moçambique</span></a></div>
+  </header>
+
+  <main class="dentro">
+    <h1>Apagar a conta</h1>
+    <p class="data">Konekta Moçambique · aplicação Konekta para Android e iPhone</p>
+
+    <p>Pode apagar a sua conta da Konekta, e os dados associados a ela, de duas formas:</p>
+    <ul>
+      <li><strong>Na aplicação:</strong> Perfil → Configurações (⚙) → <em>Apagar a conta</em>.</li>
+      <li><strong>Aqui, sem a aplicação:</strong> com o e-mail e a palavra-passe da conta, no formulário em baixo.</li>
+    </ul>
+
+    <div class="caixa aviso">
+      <p><strong>Isto não se desfaz.</strong> A conta e tudo o que é dela são apagados de imediato, e não há forma de os recuperar.</p>
+    </div>
+
+    <h2>O que é apagado</h2>
+    <ul>
+      <li>O perfil, a fotografia e o perfil profissional</li>
+      <li>As publicações, os comentários, os gostos e as histórias</li>
+      <li>As mensagens e as conversas, também do lado de quem falou consigo</li>
+      <li>Os serviços, os pedidos e as avaliações</li>
+      <li>As vagas, as candidaturas e os eventos</li>
+      <li>Os documentos e todos os ficheiros que enviou</li>
+      <li>Quem segue, quem o segue e as recomendações</li>
+    </ul>
+
+    <h2>Páginas e grupos</h2>
+    <ul>
+      <li>Se for o único dono de uma página, ela passa ao editor mais antigo. Se for o único administrador de um grupo, passa ao moderador ou ao membro mais antigo.</li>
+      <li>Se não houver mais ninguém, a página ou o grupo também é apagado.</li>
+    </ul>
+
+    <h2>O que fica</h2>
+    <ul>
+      <li>Os avisos que outras pessoas receberam, sem ligação à sua conta.</li>
+      <li>O registo das decisões de moderação sobre a conta, com o nome, para segurança de quem usa a Konekta. Guarda-se enquanto a Konekta funcionar, para impedir que uma conta suspensa volte com outro nome.</li>
+      <li>As denúncias feitas sobre o que publicou, com a cópia do texto denunciado.</li>
+    </ul>
+
+    <h2 id="formulario-titulo">Apagar agora</h2>
+    <div class="caixa">
+      <form id="formulario" aria-labelledby="formulario-titulo" novalidate>
+        <label>E-mail da conta
+          <input name="email" type="email" autocomplete="email" inputmode="email" required>
+        </label>
+        <label>Palavra-passe
+          <input name="palavra-passe" type="password" autocomplete="current-password" required>
+        </label>
+        <label>Para confirmar, escreva APAGAR
+          <input name="confirmacao" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+        </label>
+        <p id="mensagem" class="mensagem erro" role="alert" tabindex="-1" hidden></p>
+        <button id="apagar" type="submit">Apagar a conta para sempre</button>
+      </form>
+      <p id="feito" class="mensagem certo" role="status" tabindex="-1" hidden>A sua conta foi apagada. Pode desinstalar a aplicação.</p>
+      <noscript><p class="mensagem erro">Este formulário precisa de JavaScript. Pode também apagar a conta na aplicação, ou pedir por e-mail, como se explica em baixo.</p></noscript>
+    </div>
+
+    <h2>Se não conseguir entrar</h2>
+    <p>Se se esqueceu da palavra-passe, na aplicação toque em <em>Entrar</em> → <em>Esqueci a palavra-passe</em>, e depois volte aqui.</p>
+    <p>Se mesmo assim não conseguir, escreva para <a href="mailto:ilan.parso@gmail.com?subject=Apagar%20a%20conta">ilan.parso@gmail.com</a> <strong>a partir do e-mail da conta</strong>, com o assunto «Apagar a conta». Assim sabemos que o pedido é seu. A conta é apagada, com tudo o que se lista acima, no prazo máximo de 30 dias, e respondemos quando estiver feito.</p>
+  </main>
+
+  <footer class="rodape">
+    <div class="dentro">
+      <nav>
+        <a href="../privacidade/">Política de privacidade</a>
+        <a href="../termos/">Termos de utilização</a>
+        <a href="../apagar-conta/">Apagar a conta</a>
+      </nav>
+      <div>Konekta Moçambique · <a href="mailto:ilan.parso@gmail.com">ilan.parso@gmail.com</a></div>
+    </div>
+  </footer>
+
+  <script type="module" src="../js/pagina_apagar.js"></script>
+</body>
+</html>
